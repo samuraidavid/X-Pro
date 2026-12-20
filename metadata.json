@@ -1,0 +1,6 @@
+{
+  "name": "X Pro",
+  "description": "Offline Android voice command controller built with Kotlin and Jetpack Compose, with an interactive simulator, full project source code, and APK build guide.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
